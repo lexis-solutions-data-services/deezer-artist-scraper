@@ -18,13 +18,30 @@ Welcome to the Deezer Artist Scraper! This actor searches Deezer's public catalo
 | Stat | Value |
 |------|-------|
 | **Version** | `0.0.1` |
-| **Last Update** | Nov 30, 2025 |
+| **Last Update** | Dec 1, 2025 |
 
 ---
 
 
 
 The scraper takes either Deezer search terms or artist links, discovers matching profiles, and captures the full public metadata for each artist in a structured format. It keeps track of pagination behind the scenes and respects the `maxItems` limit you set, so runs finish quickly and predictably.
+
+
+## 💻 Integration Examples
+
+This repository includes example code showing how to integrate the `deezer-artist-scraper` actor into your projects.
+
+You can find example implementations in the [`examples/`](./examples) folder:
+- **TypeScript/JavaScript**: See [`examples/typescript/`](./examples/typescript) for a complete TypeScript example
+- **Python**: See [`examples/python/`](./examples/python) for a complete Python example
+
+Each example includes:
+- Ready-to-use code templates
+- Setup instructions
+- Documentation links
+
+---
+
 
 ## Use Cases
 
